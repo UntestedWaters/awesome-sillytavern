@@ -85,6 +85,7 @@ SillyTavern does not include a model. Pick a hosted API or run one on your own m
 - [Mancer](https://mancer.tech) - Hosted roleplay-oriented models with an OpenAI-compatible API.
 - [AI Horde](https://aihorde.net) - Free, volunteer-run crowd-sourced cluster; queue times vary.
 - [SpicyGate](https://spicygate.cc/guides/sillytavern) - OpenAI-compatible API with uncensored chat, image and video models, pay as you go; see the [pricing page](https://spicygate.cc/pricing). (Disclosure: maintained by the same team as this list.)
+- [UnleashedAPI](https://unleashedapi.com/sillytavern-setup.html) - OpenAI-compatible API for standard and abliterated open-weight models with 1M context, on monthly plans or pay-as-you-go credits; card or crypto.
 
 ### Run models locally
 
